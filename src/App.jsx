@@ -18,7 +18,10 @@ import {
   FileText
 } from "lucide-react";
 import { cn } from "@/src/lib/utils";
-import profileImage from './images/salman.jpg';
+import laptop from './images/laptop.jpg';
+import edusol from './images/edusol.png';
+import rb from './images/rb.png';
+import jaybz from './images/jaybz.png';
 
 // --- Components ---
 
@@ -233,12 +236,11 @@ const About = () => {
           >
 
             <div>
-                {/* <img 
-                  src={project.image} 
-                  alt={project.title} 
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
-                  referrerPolicy="no-referrer"
-                /> */}
+                <img
+                src={laptop}
+                alt="Laptop"
+                className="aspect-square rounded-[60px] object-cover w-full h-full"
+              />
             </div>
             {/* <div className="aspect-square rounded-[60px] bg-slate-100 overflow-hidden relative">
               <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-violet-500/10" />
@@ -371,7 +373,7 @@ const Skills = () => {
     },
     {
       title: "Design",
-      skills: ["Tailwind CSS", "Framer Motion", "Figma", "UI/UX", "Design Systems"]
+      skills: [" Wordpress", "Tailwind CSS", "Framer Motion"]
     }
   ];
 
@@ -409,29 +411,29 @@ const Skills = () => {
 
 const Projects = () => {
   const projects = [
-    {
-      title: "TINGDOG",
-      category: "E-Commerce Architecture",
-      description: "A high-conversion landing system for a premium pet services brand, focusing on performance and user flow.",
-      tags: ["React", "Tailwind", "Performance"],
-      image: "https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?auto=format&fit=crop&q=80&w=800",
-      link: "https://salman-webdev.github.io/tingdog/"
+   {
+      title: "EDUCESOL",
+      category: "Full-Stack Web Application",
+      description: "A comprehensive student management system designed for schools to efficiently manage student records, academic activities, and administrative processes through a seamless full-stack web platform.",
+      tags: ["Next.js", "React", "Node.js", "PostgreSQL"],
+      image: edusol,
+      link: "https://www.educesol.com/"
     },
     {
-      title: "SALS BAKERY",
-      category: "Brand Identity",
-      description: "A visual-first digital experience for a luxury bakery, emphasizing high-fidelity imagery and smooth interactions.",
-      tags: ["UI/UX", "Responsive", "Animation"],
-      image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=800",
-      link: "https://salman-webdev.github.io/salman-bakery/"
+      title: "READERSBOON",
+      category: "Content & Publishing Platform",
+      description: "An African literary magazine platform showcasing stories, essays, and creative works, built to deliver an engaging reading experience and promote diverse voices across the continent.",
+      tags: ["WordPress", "CMS", "Content Management", "Responsive Design"],
+      image: rb,
+      link: "https://readersboonafrica.com/"
     },
     {
-      title: "DICE GAME",
-      category: "Interactive Logic",
-      description: "A complex logic-based interactive application demonstrating state management and vanilla JavaScript proficiency.",
-      tags: ["JavaScript", "Logic", "UX"],
-      image: "https://images.unsplash.com/photo-1553481187-be93c21490a9?auto=format&fit=crop&q=80&w=800",
-      link: "https://salman-webdev.github.io/dicee-game/"
+      title: "JAYBZSIG",
+      category: "E-Commerce & Brand Website",
+      description: "A visually engaging website for a crochet brand, designed to showcase handcrafted products, strengthen brand identity, and provide a smooth browsing experience for customers.",
+      tags: ["WordPress", "E-Commerce", "Branding", "Responsive Design"],
+      image: jaybz,
+      link: "https://jaybzsig.com/"
     }
   ];
 
@@ -448,7 +450,8 @@ const Projects = () => {
             </h2>
           </div>
           <a href="#" className="text-indigo-600 font-bold text-sm uppercase tracking-widest flex items-center gap-3 hover:gap-4 transition-all duration-300">
-            View Archive <ExternalLink className="w-4 h-4" />
+            {/* View Archive  */}
+            <ExternalLink className="w-4 h-4" />
           </a>
         </div>
 
