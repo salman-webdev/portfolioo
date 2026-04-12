@@ -18,6 +18,7 @@ import {
   FileText
 } from "lucide-react";
 import { cn } from "@/src/lib/utils";
+import profileImage from './images/salman.jpg';
 
 // --- Components ---
 
@@ -230,20 +231,34 @@ const About = () => {
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="aspect-square rounded-[60px] bg-slate-100 overflow-hidden relative">
+
+            <div>
+                {/* <img 
+                  src={project.image} 
+                  alt={project.title} 
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                  referrerPolicy="no-referrer"
+                /> */}
+            </div>
+            {/* <div className="aspect-square rounded-[60px] bg-slate-100 overflow-hidden relative">
               <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-violet-500/10" />
               <div className="absolute inset-0 flex items-center justify-center p-12">
                 <div className="w-full h-full border-2 border-dashed border-slate-200 rounded-[40px] flex items-center justify-center">
                   <Cpu className="w-24 h-24 text-slate-300" />
                 </div>
               </div>
+            </div> */}
+            <div>
+              <></>
             </div>
-            <div className="absolute -bottom-10 -right-10 bg-white p-8 rounded-[32px] shadow-2xl shadow-slate-200 border border-slate-100 max-w-[240px]">
+
+        
+            {/* <div className="absolute -bottom-10 -right-10 bg-white p-8 rounded-[32px] shadow-2xl shadow-slate-200 border border-slate-100 max-w-[240px]">
               <p className="text-4xl font-display font-bold text-slate-900 mb-2">05+</p>
               <p className="text-xs font-bold uppercase tracking-widest text-slate-500 leading-relaxed">
                 Years of Engineering Excellence
               </p>
-            </div>
+            </div> */}
           </motion.div>
 
           <motion.div
